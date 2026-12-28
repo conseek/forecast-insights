@@ -1,16 +1,64 @@
-# React + Vite
+# Forecast Weather API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A JavaScript application for retrieving and displaying current weather forecasts for locations around the world.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search for a location by city name
+- Display current temperature and weather conditions
+- Show forecast information
+- Handle invalid locations and API errors
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- Node.js and npm
+- A weather API key from a supported weather provider
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation
+
+```bash
+npm install
+```
+
+Create an environment file if required by the application and add your API key:
+
+```env
+WEATHER_API_KEY=your_api_key_here
+```
+
+### Run the App
+
+```bash
+npm start
+```
+
+Then open the local address shown in your terminal.
+
+## Usage
+
+Enter a city or location in the search field and submit the form. The app will display the weather data returned by the API.
+
+## Scripts
+
+```bash
+npm start       # Start the application
+npm test        # Run tests
+npm run build   # Create a production build
+```
+
+## Technologies
+
+- JavaScript
+- HTML
+- CSS
+- Weather API
+
+## Contributing
+
+Contributions are welcome. Fork the repository, make your changes, and open a pull request.
+
+## License
+
+MIT License
